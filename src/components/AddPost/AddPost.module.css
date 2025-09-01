@@ -1,0 +1,23 @@
+:root {
+  --card-border: #e5e7eb;
+}
+
+.addPostSection {
+  padding: 1.5rem 0.75rem;
+}
+
+.card {
+  background: color-mix(in oklab, #ffffff 80%, transparent);
+  border: 1px solid var(--card-border);
+  border-radius: 1rem;
+  backdrop-filter: blur(6px);
+}
+
+.heading {
+  font-family: "DynaPuff", system-ui;
+  letter-spacing: 0.3px;
+}
+
+.input {
+  border-radius: 0.75rem;
+}
